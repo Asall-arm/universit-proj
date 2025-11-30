@@ -1,0 +1,401 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "firstName": "علی",
+      "lastName": "محمدی",
+      "studentNumber": "S1001"
+    },
+    {
+      "id": 2,
+      "firstName": "سارا",
+      "lastName": "کریمی",
+      "studentNumber": "S1002"
+    },
+    {
+      "id": 3,
+      "firstName": "مریم",
+      "lastName": "حیدری",
+      "studentNumber": "S1003"
+    },
+    {
+      "id": 4,
+      "firstName": "حسین",
+      "lastName": "نجفی",
+      "studentNumber": "S1004"
+    },
+    {
+      "id": 5,
+      "firstName": "رضا",
+      "lastName": "کاظمی",
+      "studentNumber": "S1005"
+    },
+    {
+      "id": 6,
+      "firstName": "نرجس",
+      "lastName": "جعفری",
+      "studentNumber": "S1006"
+    },
+    {
+      "id": 7,
+      "firstName": "امیر",
+      "lastName": "شریفی",
+      "studentNumber": "S1007"
+    },
+    {
+      "id": 8,
+      "firstName": "فاطمه",
+      "lastName": "موسوی",
+      "studentNumber": "S1008"
+    },
+    {
+      "id": 9,
+      "firstName": "مهدی",
+      "lastName": "رفیعی",
+      "studentNumber": "S1009"
+    },
+    {
+      "id": 10,
+      "firstName": "نگار",
+      "lastName": "قاسمی",
+      "studentNumber": "S1010"
+    }
+  ],
+  "professors": [
+    {
+      "id": 1,
+      "firstName": "دکتر",
+      "lastName": "نجفی",
+      "department": "ریاضی",
+      "coursesid": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": 2,
+      "firstName": "دکتر",
+      "lastName": "حسن‌زاده",
+      "department": "فیزیک",
+      "coursesid": [
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "firstName": "دکتر",
+      "lastName": "کریمی",
+      "department": "برق",
+      "coursesid": [
+        5
+      ]
+    },
+    {
+      "id": 4,
+      "firstName": "دکتر",
+      "lastName": "مرادی",
+      "department": "کامپیوتر",
+      "coursesid": [
+        3
+      ]
+    },
+    {
+      "id": 5,
+      "firstName": "دکتر",
+      "lastName": "صبوری",
+      "department": "شیمی",
+      "coursesid": [
+        4
+      ]
+    },
+    {
+      "id": 6,
+      "firstName": "دکتر",
+      "lastName": "کوهی",
+      "department": "عمران",
+      "coursesid": [
+        6
+      ]
+    },
+    {
+      "id": 7,
+      "firstName": "دکتر",
+      "lastName": "رستمی",
+      "department": "معماری",
+      "coursesid": [
+        7
+      ]
+    },
+    {
+      "id": 8,
+      "firstName": "دکتر",
+      "lastName": "شکری",
+      "department": "آمار",
+      "coursesid": [
+        8
+      ]
+    },
+    {
+      "id": 9,
+      "firstName": "دکتر",
+      "lastName": "کریمیان",
+      "department": "زیست",
+      "coursesid": [
+        9
+      ]
+    },
+    {
+      "id": 10,
+      "firstName": "دکتر",
+      "lastName": "شیرازی",
+      "department": "مالی",
+      "coursesid": [
+        10
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "code": "MATH101",
+      "title": "ریاضیات پایه",
+      "credits": 3
+    },
+    {
+      "id": 2,
+      "code": "PHYS101",
+      "title": "فیزیک عمومی",
+      "credits": 3
+    },
+    {
+      "id": 3,
+      "code": "CS101",
+      "title": "مقدمه‌ای بر کامپیوتر",
+      "credits": 3
+    },
+    {
+      "id": 4,
+      "code": "CHEM101",
+      "title": "شیمی عمومی",
+      "credits": 2
+    },
+    {
+      "id": 5,
+      "code": "EE101",
+      "title": "مدارهای الکتریکی",
+      "credits": 3
+    },
+    {
+      "id": 6,
+      "code": "CIV101",
+      "title": "مبانی عمران",
+      "credits": 2
+    },
+    {
+      "id": 7,
+      "code": "ARCH101",
+      "title": "طراحی مقدماتی",
+      "credits": 3
+    },
+    {
+      "id": 8,
+      "code": "STAT101",
+      "title": "آمار و احتمال",
+      "credits": 3
+    },
+    {
+      "id": 9,
+      "code": "BIO101",
+      "title": "مبانی زیست‌شناسی",
+      "credits": 2
+    },
+    {
+      "id": 10,
+      "code": "FIN101",
+      "title": "اصول مالی",
+      "credits": 3
+    }
+  ],
+  "enrollments": [
+    {
+      "id": 1,
+      "studentid": 1,
+      "courseid": 1,
+      "professorid": 1,
+      "grades": [
+        18
+      ]
+    },
+    {
+      "id": 2,
+      "studentid": 1,
+      "courseid": 8,
+      "professorid": 1,
+      "grades": [
+        15
+      ]
+    },
+    {
+      "id": 3,
+      "studentid": 2,
+      "courseid": 3,
+      "professorid": 4,
+      "grades": [
+        14
+      ]
+    },
+    {
+      "id": 4,
+      "studentid": 2,
+      "courseid": 2,
+      "professorid": 2,
+      "grades": [
+        12
+      ]
+    },
+    {
+      "id": 5,
+      "studentid": 3,
+      "courseid": 4,
+      "professorid": 5,
+      "grades": [
+        16
+      ]
+    },
+    {
+      "id": 6,
+      "studentid": 3,
+      "courseid": 1,
+      "professorid": 1,
+      "grades": [
+        17
+      ]
+    },
+    {
+      "id": 7,
+      "studentid": 4,
+      "courseid": 6,
+      "professorid": 6,
+      "grades": [
+        13
+      ]
+    },
+    {
+      "id": 8,
+      "studentid": 4,
+      "courseid": 5,
+      "professorid": 3,
+      "grades": [
+        11
+      ]
+    },
+    {
+      "id": 9,
+      "studentid": 5,
+      "courseid": 9,
+      "professorid": 9,
+      "grades": [
+        19
+      ]
+    },
+    {
+      "id": 10,
+      "studentid": 5,
+      "courseid": 4,
+      "professorid": 5,
+      "grades": [
+        18
+      ]
+    },
+    {
+      "id": 11,
+      "studentid": 6,
+      "courseid": 10,
+      "professorid": 10,
+      "grades": [
+        14
+      ]
+    },
+    {
+      "id": 12,
+      "studentid": 6,
+      "courseid": 8,
+      "professorid": 8,
+      "grades": [
+        16
+      ]
+    },
+    {
+      "id": 13,
+      "studentid": 7,
+      "courseid": 7,
+      "professorid": 7,
+      "grades": [
+        15
+      ]
+    },
+    {
+      "id": 14,
+      "studentid": 7,
+      "courseid": 3,
+      "professorid": 4,
+      "grades": [
+        17
+      ]
+    },
+    {
+      "id": 15,
+      "studentid": 8,
+      "courseid": 2,
+      "professorid": 2,
+      "grades": [
+        12
+      ]
+    },
+    {
+      "id": 16,
+      "studentid": 8,
+      "courseid": 6,
+      "professorid": 6,
+      "grades": [
+        13
+      ]
+    },
+    {
+      "id": 17,
+      "studentid": 9,
+      "courseid": 9,
+      "professorid": 9,
+      "grades": [
+        18
+      ]
+    },
+    {
+      "id": 18,
+      "studentid": 9,
+      "courseid": 1,
+      "professorid": 1,
+      "grades": [
+        19
+      ]
+    },
+    {
+      "id": 19,
+      "studentid": 10,
+      "courseid": 10,
+      "professorid": 10,
+      "grades": [
+        11
+      ]
+    },
+    {
+      "id": 20,
+      "studentid": 10,
+      "courseid": 7,
+      "professorid": 7,
+      "grades": [
+        14
+      ]
+    }
+  ]
+}
