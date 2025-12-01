@@ -25,7 +25,7 @@ export interface Enrollment {
     studentid: number;
     professorid: number;
     courseid: number;
-    grades: number[];
+    grades: number;
     
 }
 

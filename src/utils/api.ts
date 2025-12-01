@@ -44,7 +44,7 @@ export async function deleteData(url: string) {
 
 export async function updateData(url: string, body: unknown) {
   const res = await fetch(url, {
-    method: "PUT",
+    method: "PATCH",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
   });

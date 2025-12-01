@@ -34,14 +34,14 @@ const CourseDetails=({ course, enrollments, students, professors }: Props)=> {
               </div>
 
               <div className="text-right">
-                {e.grades && e.grades.length ? (
-                  e.grades.map((g, idx) => (
-                    <span key={idx} className="inline-block mr-2 px-2 py-0.5 bg-green-50 text-green-800 rounded">
-                      {g}
-                    </span>
-                  ))
+                {e.grades ? (
+                          (
+                            <span className="inline-block mr-2 px-2 py-0.5 bg-indigo-50 text-indigo-700 rounded">
+                              {e.grades}
+                            </span>
+                          )
                 ) : (
-                  <span className="text-gray-400">No grades</span>
+                  <span className="text-gray-400">نمره‌ای ثبت نشده‌است</span>
                 )}
               </div>
             </div>

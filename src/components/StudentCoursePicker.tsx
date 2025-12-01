@@ -15,9 +15,9 @@ const StudentCoursePicker=({ student, courses, professors, onCreated }: Props) =
   const [saving, setSaving] = useState(false);
 
   // فقط اساتیدی که این درس را دارند نشان داده می‌شوند:
-  const availableProfessors = selectedCourse
-    ? professors.filter((p) => p.coursesids?.includes(Number(selectedCourse)))
-    : professors;
+  // const availableProfessors = selectedCourse
+  //   ? professors.filter((p) => p.coursesids?.includes(Number(selectedCourse)))
+  //   : professors;
 
   const handleSubmit = async () => {
     if (!selectedCourse || !selectedProfessor) {
@@ -29,7 +29,7 @@ const StudentCoursePicker=({ student, courses, professors, onCreated }: Props) =
       studentid: student.id,
       courseid: Number(selectedCourse),
       professorid: Number(selectedProfessor),
-      grades: [] 
+      grades: null, 
     };
 
     try {
@@ -57,7 +57,7 @@ const StudentCoursePicker=({ student, courses, professors, onCreated }: Props) =
         value={selectedCourse}
         onChange={(e) => {
           setSelectedCourse(e.target.value === "" ? "" : Number(e.target.value));
-          setSelectedProfessor("");
+          // setSelectedProfessor("");
         }}
       >
         <option value="">انتخاب درس...</option>
@@ -71,12 +71,14 @@ const StudentCoursePicker=({ student, courses, professors, onCreated }: Props) =
       <select
         className="w-full p-2 border rounded mb-3"
         value={selectedProfessor}
-        onChange={(e) => setSelectedProfessor(e.target.value === "" ? "" : Number(e.target.value))}
-        disabled={!selectedCourse}
+        onChange={(e) => {
+          setSelectedProfessor(e.target.value === "" ? "" : Number(e.target.value));
+          // setSelectedCourse("");
+        }}
       >
         <option value="">انتخاب استاد...</option>
-        {availableProfessors.map((p) => (
-          <option key={p.id} value={p.id}>
+{professors.map((p) => (
+            <option key={p.id} value={p.id}>
             {p.firstName} {p.lastName} — {p.department}
           </option>
         ))}

@@ -222,180 +222,151 @@
       "studentid": 1,
       "courseid": 1,
       "professorid": 1,
-      "grades": [
-        18
-      ]
+      "grades": 18
     },
     {
       "id": 2,
       "studentid": 1,
       "courseid": 8,
       "professorid": 1,
-      "grades": [
-        15
-      ]
+      "grades": 15
     },
     {
       "id": 3,
       "studentid": 2,
       "courseid": 3,
       "professorid": 4,
-      "grades": [
-        14
-      ]
+      "grades": 14
     },
     {
       "id": 4,
       "studentid": 2,
       "courseid": 2,
       "professorid": 2,
-      "grades": [
-        12
-      ]
+      "grades": 12
     },
     {
       "id": 5,
       "studentid": 3,
       "courseid": 4,
       "professorid": 5,
-      "grades": [
-        16
-      ]
+      "grades": 16
     },
     {
       "id": 6,
       "studentid": 3,
       "courseid": 1,
       "professorid": 1,
-      "grades": [
-        17
-      ]
+      "grades": 17
     },
     {
       "id": 7,
       "studentid": 4,
       "courseid": 6,
       "professorid": 6,
-      "grades": [
-        13
-      ]
+      "grades": 13
     },
     {
       "id": 8,
       "studentid": 4,
       "courseid": 5,
       "professorid": 3,
-      "grades": [
-        11
-      ]
+      "grades": 11
     },
     {
       "id": 9,
       "studentid": 5,
       "courseid": 9,
       "professorid": 9,
-      "grades": [
-        19
-      ]
+      "grades": 19
     },
     {
       "id": 10,
       "studentid": 5,
       "courseid": 4,
       "professorid": 5,
-      "grades": [
-        18
-      ]
+      "grades": 18
     },
     {
       "id": 11,
       "studentid": 6,
       "courseid": 10,
       "professorid": 10,
-      "grades": [
-        14
-      ]
+      "grades": 14
     },
     {
       "id": 12,
       "studentid": 6,
       "courseid": 8,
       "professorid": 8,
-      "grades": [
-        16
-      ]
+      "grades": 16
     },
     {
       "id": 13,
       "studentid": 7,
       "courseid": 7,
       "professorid": 7,
-      "grades": [
-        15
-      ]
+      "grades": 15
     },
     {
       "id": 14,
       "studentid": 7,
       "courseid": 3,
       "professorid": 4,
-      "grades": [
-        17
-      ]
+      "grades": 17
     },
     {
       "id": 15,
       "studentid": 8,
       "courseid": 2,
       "professorid": 2,
-      "grades": [
-        12
-      ]
+      "grades": 12
     },
     {
       "id": 16,
       "studentid": 8,
       "courseid": 6,
       "professorid": 6,
-      "grades": [
-        13
-      ]
+      "grades": 13
     },
     {
       "id": 17,
       "studentid": 9,
       "courseid": 9,
       "professorid": 9,
-      "grades": [
-        18
-      ]
+      "grades": 18
     },
     {
       "id": 18,
       "studentid": 9,
       "courseid": 1,
       "professorid": 1,
-      "grades": [
-        19
-      ]
+      "grades": 19
     },
     {
       "id": 19,
       "studentid": 10,
       "courseid": 10,
       "professorid": 10,
-      "grades": [
-        11
-      ]
+      "grades": 11
     },
     {
       "id": 20,
       "studentid": 10,
       "courseid": 7,
       "professorid": 7,
-      "grades": [
-        14
-      ]
+      "grades": 14
+    },
+    {
+      "grades": 19,
+      "id": "b2d0"
+    },
+    {
+      "id": "6059",
+      "studentid": 1,
+      "courseid": 2,
+      "professorid": 2,
+      "grades": 10
     }
   ]
 }
